@@ -6,7 +6,7 @@
 
 ${\space}$
 
-${\color{#5b1e45} put his canine teeth on the side of my neck}$
+${\color{#5b1e45} put \space his \space canine \space teeth \space on \space the \space side \space of \space my \space neck}$
 
 ${\space}$
 ${\space}$
