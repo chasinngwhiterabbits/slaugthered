@@ -17,7 +17,7 @@ ${\space}$
 
 
 <details>
-<summary>${\color{#dfc18e} i \space dont \space play \space abt \space them}$</summary>
+<summary>${\color{#dfc18e} click}$</summary>
 
 ${ \space}$
 
