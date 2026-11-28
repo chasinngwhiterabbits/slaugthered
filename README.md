@@ -16,12 +16,6 @@ ${\space}$
 
 ${ \space}$
 
-<img width="400" height="400" alt="kirkbakfromcathy" src="https://github.com/user-attachments/assets/b770be3f-babf-43c7-b18f-15579dc65a69" />
-
-${\color{#a3535f} ╰┈➤ \space from \space}$ ${\color{#e0b577} }$ [Cathyy](https://github.com/obsessedgojo)
-
-${ \space}$
-
 <img width="633" height="542" alt="image" src="https://github.com/user-attachments/assets/3a9aa90a-46a6-490b-98b2-c5a5edfa4164" />
 
 ${\color{#dfc18e} sis \space feeding \space into \space my \ delusions}$
