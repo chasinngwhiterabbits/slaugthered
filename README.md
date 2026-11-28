@@ -39,4 +39,4 @@ ${ \space}$
 
 ${\space}$
 
-<img width="308" height="442" alt="krbkkidstinted" src="https://github.com/user-attachments/assets/69bb3a25-8b7b-4e0c-af4b-4f371b088d7c" />
+<img width="108" height="142" alt="krbkkidstinted" src="https://github.com/user-attachments/assets/69bb3a25-8b7b-4e0c-af4b-4f371b088d7c" />
