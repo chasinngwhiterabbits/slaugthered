@@ -6,10 +6,6 @@
 
 ${\space}$
 
-<img width="508" height="642" alt="krbkkidstinted" src="https://github.com/user-attachments/assets/69bb3a25-8b7b-4e0c-af4b-4f371b088d7c" />
-
-${\space}$
-
 ${\color{#5b1e45} Sign}$ [atabukk۶ৎ](https://kiribaku.atabook.org/)
 
 ${\space}$
@@ -42,3 +38,5 @@ ${ \space}$
 </details>
 
 ${\space}$
+
+<img width="508" height="642" alt="krbkkidstinted" src="https://github.com/user-attachments/assets/69bb3a25-8b7b-4e0c-af4b-4f371b088d7c" />
