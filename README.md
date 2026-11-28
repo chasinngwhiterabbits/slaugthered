@@ -9,7 +9,12 @@ ${\space}$
 ${\color{#5b1e45} put \space his \space canine \space teeth \space on \space the \space side \space of \space my \space neck}$
 
 ${\space}$
+
+<img width="108" height="142" alt="krbkkidstinted" src="https://github.com/user-attachments/assets/69bb3a25-8b7b-4e0c-af4b-4f371b088d7c" />
+
 ${\space}$
+${\space}$
+
 
 <details>
 <summary>${\color{#dfc18e} i \space dont \space play \space abt \space them}$</summary>
@@ -20,7 +25,3 @@ ${ \space}$
 
 
 </details>
-
-${\space}$
-
-<img width="108" height="142" alt="krbkkidstinted" src="https://github.com/user-attachments/assets/69bb3a25-8b7b-4e0c-af4b-4f371b088d7c" />
