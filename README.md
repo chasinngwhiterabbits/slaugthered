@@ -21,9 +21,6 @@ ${\space}$
 
 ${ \space}$
 
-<img width="524" height="510" alt="image" src="https://github.com/user-attachments/assets/d9cf5a67-48ba-471d-a77c-192f62fa705c" />
-
-<img width="633" height="542" alt="image" src="https://github.com/user-attachments/assets/3a9aa90a-46a6-490b-98b2-c5a5edfa4164" />
-
+<img width="324" height="310" alt="image" src="https://github.com/user-attachments/assets/d9cf5a67-48ba-471d-a77c-192f62fa705c" />
 
 </details>
